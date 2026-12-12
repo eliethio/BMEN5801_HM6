@@ -1,0 +1,3 @@
+Model,Hidden_Size,Trainable_Params,Best_Val_AUROC,Best_Val_Epoch,Best_Ckpt_Test_AUROC,Best_Ckpt_Test_Acc,Final_Ep100_Val_AUROC,Final_Ep100_Test_AUROC,Final_Ep100_Test_Acc,Final_Ep100_Test_F1,Test_TN,Test_FP,Test_FN,Test_TP
+RNN,64,4353,0.7244,9,0.458,0.4482,0.62,0.5482,0.5266,0.5395,267,333,174,297
+LSTM,64,17217,0.9653,85,0.9236,0.8908,0.8948,0.9899,0.9029,0.8994,502,98,6,465

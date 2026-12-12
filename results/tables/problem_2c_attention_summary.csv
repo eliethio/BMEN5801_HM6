@@ -1,0 +1,2 @@
+Model,Hidden_Size,Trainable_Params,Best_Val_AUROC,Best_Val_Epoch,Best_Ckpt_Test_AUROC,Best_Ckpt_Test_Acc,Final_Ep100_Val_AUROC,Final_Ep100_Test_AUROC,Final_Ep100_Test_Acc,Final_Ep100_Test_F1,Test_TN,Test_FP,Test_FN,Test_TP
+Attention-LSTM,64,19329,0.9786,94,0.995,0.9645,0.963,0.971,0.8627,0.8635,459,141,6,465

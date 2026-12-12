@@ -1,0 +1,4 @@
+Case,Test_Index,Record_ID,True_Class,Predicted_Class,Pred_Prob_V,Peak_Attn_Sample_Rel,Peak_Attn_Weight,Primary_Focus_Region,Top20_Samples_Range_Rel,Top20_Cumulative_Attn,PreQRS_Attn_Share,QRS_Attn_Share,STT_Attn_Share
+Correct Normal ('N'),141,205,N,N,0.0004,-3,0.0107,QRS complex (R-peak annotation region),"[-5, 117]",0.1855,0.0168,0.3353,0.6479
+Correct PVC ('V'),244,205,V,V,0.9986,35,0.0145,QRS complex (R-peak annotation region),"[-74, 49]",0.1683,0.3565,0.271,0.3725
+Misclassified Beat,273,223,N,V,0.9587,-4,0.0358,QRS complex (R-peak annotation region),"[-13, 112]",0.4019,0.2326,0.5152,0.2521
