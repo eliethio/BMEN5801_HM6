@@ -1,0 +1,10 @@
+Class_or_Metric,precision,recall,f1-score,support
+AbdomenCT,1.0,1.0,1.0,40.0
+BreastMRI,1.0,1.0,1.0,40.0
+CXR,1.0,1.0,1.0,40.0
+ChestCT,1.0,1.0,1.0,40.0
+Hand,1.0,1.0,1.0,40.0
+HeadCT,1.0,1.0,1.0,40.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,240.0
+weighted avg,1.0,1.0,1.0,240.0

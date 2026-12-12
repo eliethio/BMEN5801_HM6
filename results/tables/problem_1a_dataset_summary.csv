@@ -1,0 +1,7 @@
+Class_Index,Class_Name,Selected_Image_Count,Image_Shape_CHW,First_File_Example,Pixel_Min,Pixel_Max
+0,AbdomenCT,200,"(1, 64, 64)",000000.jpeg,0.3176,1.0
+1,BreastMRI,200,"(1, 64, 64)",000000.jpeg,0.0,0.9569
+2,CXR,200,"(1, 64, 64)",000000.jpeg,0.0,1.0
+3,ChestCT,200,"(1, 64, 64)",000000.jpeg,0.4706,0.9961
+4,Hand,200,"(1, 64, 64)",000000.jpeg,0.0,1.0
+5,HeadCT,200,"(1, 64, 64)",000000.jpeg,0.0,1.0

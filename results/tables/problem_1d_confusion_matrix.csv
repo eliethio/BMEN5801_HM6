@@ -1,0 +1,7 @@
+,Pred_AbdomenCT,Pred_BreastMRI,Pred_CXR,Pred_ChestCT,Pred_Hand,Pred_HeadCT
+True_AbdomenCT,40,0,0,0,0,0
+True_BreastMRI,0,40,0,0,0,0
+True_CXR,0,0,40,0,0,0
+True_ChestCT,0,0,0,40,0,0
+True_Hand,0,0,0,0,40,0
+True_HeadCT,0,0,0,0,0,40

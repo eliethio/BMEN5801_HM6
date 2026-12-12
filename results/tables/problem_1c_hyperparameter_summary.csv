@@ -1,0 +1,6 @@
+Configuration,Dropout_p,Learning_Rate,Min_Val_Loss,Min_Val_Loss_Epoch,Max_Val_Acc,Max_Val_Acc_Epoch,Final_Train_Loss_Ep100,Final_Train_Acc_Ep100,Final_Val_Loss_Ep100,Final_Val_Acc_Ep100,Test_Acc_Ep100
+"Baseline (p=0.0, lr=0.001)",0.0,0.001,0.0,99,1.0,5,0.0,1.0,0.0,1.0,1.0
+Dropout p=0.2 (lr=0.001),0.2,0.001,0.0,87,1.0,8,0.0012,1.0,0.0,1.0,1.0
+Dropout p=0.4 (lr=0.001),0.4,0.001,0.0001,72,1.0,13,0.0056,0.9987,0.0003,1.0,1.0
+LR=0.0001 (p=0.0),0.0,0.0001,0.001,100,1.0,22,0.0005,1.0,0.001,1.0,0.9958
+LR=0.01 (p=0.0),0.0,0.01,0.0,100,1.0,5,0.0,1.0,0.0,1.0,0.9917
