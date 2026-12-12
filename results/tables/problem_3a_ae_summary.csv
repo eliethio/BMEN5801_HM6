@@ -1,0 +1,2 @@
+Architecture,Latent_Dim,Trainable_Params,Epochs,Initial_Ep1_MSE,Final_Overall_MSE,Final_Normal_N_MSE,Final_AFIB_MSE
+MLP Autoencoder (360->180->64->16->64->180->360),16,155552,100,0.093626,0.002958,0.001795,0.00354

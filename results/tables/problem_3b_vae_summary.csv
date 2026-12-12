@@ -1,0 +1,2 @@
+Model,Latent_Dim,Trainable_Params,Beta_KL,Epochs,Ep1_Total_Loss,Ep150_Total_Loss,Ep150_MSE_Loss,Ep150_KL_Div,Real_AFIB_Mean_Amp,Synth_AFIB_Mean_Amp,Real_AFIB_Std_Amp,Synth_AFIB_Std_Amp,Real_AFIB_Roughness,Synth_AFIB_Roughness
+"ECGVAE (360->180->64->[mu,logvar:16]->64->180->360)",16,156592,0.002,150,0.130424,0.007827,0.004637,1.595272,0.0468,0.0602,0.4662,0.4191,0.0367,0.0275

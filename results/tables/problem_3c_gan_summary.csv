@@ -1,0 +1,2 @@
+Model,Noise_Dim,Generator_Params,Discriminator_Params,Epochs,Ep1_D_Loss,Ep1_G_Loss,Ep200_D_Loss,Ep200_G_Loss,Ep200_D_Prob_Real,Ep200_D_Prob_Fake,Real_AFIB_Mean_Amp,GAN_Synth_Mean_Amp,Real_AFIB_Std_Amp,GAN_Synth_Std_Amp,Real_AFIB_Roughness,GAN_Synth_Roughness
+1D Conv-GAN (G: 32->45x64->360x1; D: 360x1->45x128->1),32,134433,57345,200,0.571,1.0194,0.6756,0.8378,0.4604,0.4402,0.0468,0.0704,0.4662,0.4487,0.0367,0.0328
