@@ -1,0 +1,3 @@
+Query_Type,Mean_Cosine_Sim,Std_Cosine_Sim,Min_Cosine_Sim,Max_Cosine_Sim,Top1_PMID,Top2_PMID
+In-Domain (GLP-1 Cardiovascular),0.6357,0.0875,0.3337,0.7919,38809399,38766425
+Out-of-Domain (Tectonic Subduction),-0.0066,0.0443,-0.1211,0.1071,24855202,42292722

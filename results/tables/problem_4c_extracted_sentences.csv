@@ -1,0 +1,7 @@
+Doc_Rank,PMID,Sentence_Index,Matched_Keywords,Semantic_Similarity,Extracted_Sentence
+1,38809399,1,"cardiovascular, glp-1",0.777,PURPOSE OF REVIEW: Glucagon-like peptide-1 receptor agonists (GLP-1RAs) are gaining importance due to their effects on cardiovascular parameters.
+1,38809399,2,"cardiovascular, glp-1",0.8422,This review discusses the findings of dedicated cardiovascular outcome trials of GLP-1RAs and summarizes their utility to help clinicians understand their role in cardiovascular disease.
+1,38809399,4,"cardiovascular, glp-1",0.7197,Cardiovascular outcome trials have shown GLP-1RAs decrease the primary composite outcome of the first occurrence of major adverse cardiovascular events (MACE) in patients with diabetes.
+2,38766425,1,"cardiovascular, heart",0.8337,Therapy with glucagon-like peptide 1 (GLP1) receptor agonists has raised great interest for its beneficial cardiovascular effects in preventing atherosclerosis and heart failure-related outcomes.
+2,38766425,3,heart,0.8521,GLP1 receptor agonists appear to prevent hospitalization for new-onset heart failure and reduce symptoms in heart failure with preserved ejection fraction (as demonstrated by the recent STEP-HFpEF Trial).
+2,38766425,5,"cardiovascular, heart",0.8159,"GLP1 receptor agonists benefit the cardiovascular system indirectly through their marked metabolic effects (improved weight management, glycemic control, blood pressure, systemic and tissue inflammation), while direct effects on the heart have been questioned."
