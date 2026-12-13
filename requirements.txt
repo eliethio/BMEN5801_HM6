@@ -1,0 +1,8 @@
+"python_version": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch_version": "2.14.1+cu130",
+  "numpy_version": "2.4.6",
+  "scipy_version": "1.16.3",
+  "sklearn_version": "1.6.1",
+  "cuda_available": true,
+  "device_name": "NVIDIA L4"
